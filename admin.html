@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>YN TECH Admin</title><link rel="stylesheet" href="style.css"></head><body><main>
+<section class="glass"><h2>YN TECH Admin</h2><form id="login"><input id="email" type="email" placeholder="Admin email" required><input id="pass" type="password" placeholder="Password" required><button class="btn">Sign in</button></form><p id="msg">Loading…</p><button id="out" hidden>Sign out</button></section>
+<div id="panel" hidden>
+<section class="glass"><h2>Participants (<span id="n">0</span>)</h2><input id="q" placeholder="Search name, username or contact"><div class="row"><button id="csv">Export CSV</button></div><div class="scroll"><table><thead><tr><th>Name</th><th>Instagram</th><th>Contact</th><th>Confirmed</th><th>Registered (IST)</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="glass"><h2>Site content</h2><form id="edit">
+<label>Giveaway information<textarea name="info"></textarea></label>
+<label>Instagram link 1<input name="ig0" type="url"></label><label>Instagram link 2<input name="ig1" type="url"></label><label>Instagram link 3<input name="ig2" type="url"></label>
+<label>Facebook page<input name="facebook" type="url"></label><label>YouTube channel<input name="youtube" type="url"></label>
+<label>Video 1 title<input name="t0"></label><label>Video 1 link<input name="v0" type="url"></label>
+<label>Video 2 title<input name="t1"></label><label>Video 2 link<input name="v1" type="url"></label>
+<label>Video 3 title<input name="t2"></label><label>Video 3 link<input name="v2" type="url"></label>
+<label>Winner announcement<textarea name="winners"></textarea></label><button class="btn">Save and publish</button></form></section></div></main>
+<script type="module" src="admin.js"></script></body></html>
